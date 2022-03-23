@@ -1,5 +1,3 @@
-## Linux CLI - Push Notifications for Staking
-
 ### Requirements
 You will need a free Pushover account (https://pushover.net/) for the push notifications. Any other push service API could also work, but for the purposes of this guide we'll use Pushover.
 You will need your "User Key" and an "API Token/Key" from your Pushover account. You will also need at least 1 device registered with Pushover to receive push notifications, details can be found in Pushover's documentation.
