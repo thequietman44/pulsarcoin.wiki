@@ -73,6 +73,22 @@ BLOCKHASHFILE="$SCRIPTDIR/blockhashes.txt"
 
 touch $BLOCKHASHFILE
 
+# Make sure pulsard is running
+if ( ! pgrep pulsard > /dev/null ); then
+    echo "pulsard is not running!"
+    pushover "pulsard is not running!"
+
+    # Start pulsard
+    $PULSARDIR/pulsard --server --daemon --banscore=10000
+
+    # Uncomment the following 2 lines and insert your wallet password if you want your wallet to unlock automatically
+    #sleep 30
+    #$PULSARDIR/pulsar-cli walletpassphrase "YOUR PASSPHRASE HERE" 31536000 true
+
+    # Clean exit instead of running the rest of the script
+    exit 0
+fi
+
 # Variables
 CURRENTTIME=$(date +%s)
 UNLOCKEDTIME=`$PULSARDIR/pulsar-cli getwalletinfo | jq '.unlocked_until'`
