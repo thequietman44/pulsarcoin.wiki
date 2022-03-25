@@ -45,9 +45,8 @@ pushover "This is a test message"
 7. You should receive a push notification within a few seconds. If not, make sure you pasted the correct User and API key. 
 **Note:** You can now use the `pushover` command to send push notifications from any script or terminal on this PC.
 
-
-
-
+&nbsp;  
+&nbsp;  
 
 ### Staking Reward Script Setup
 
