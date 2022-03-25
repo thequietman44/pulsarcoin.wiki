@@ -46,6 +46,9 @@ pushover "This is a test message"
 **Note:** You can now use the `pushover` command to send push notifications from any script or terminal on this PC.
 
 
+
+
+
 ### Staking Reward Script Setup
 
 1. Install one dependency `jq`:
