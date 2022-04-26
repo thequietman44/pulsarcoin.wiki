@@ -4,17 +4,17 @@ If you have any questions about PulsarCoin (PLSR) that are not answered on the w
 
 ## 1. Get the Pulsar Wallet
 
-Before you can acquire PLSR you need a place to store it. See the [Windows wallet setup guide](WindowsGUI-WalletSetup.md) or the [Linux CLI wallet setup guide](LinuxCLI-WalletStakingSetup.md) for step-by-step instructions to install the Pulsar wallet and get an address to deposit your PLSR.
+Before you can acquire PLSR you need a place to store it. See the [Windows wallet setup guide](WindowsGUI-WalletSetup) or the [Linux CLI wallet setup guide](LinuxCLI-WalletStakingSetup) for step-by-step instructions to install the Pulsar wallet and get an address to deposit your PLSR.
 
 Another option is to sign up for an online [Beehive Wallet](https://beehivewallet.link/index) to store and stake your PLSR. While the official Pulsar wallet is recommended, Beehive Wallet is a convenient option for those who plan to stake and hold PLSR.
 
-**NOTE**: It's critical to keep a backup of your `wallet.dat` file. This file contains your private keys and without them you will lose acess to any PLSR stored in your wallet. See the [Windows Backup Guide](WindowsGUI-Troubleshooting.md#back-up-your-wallet) for instructions.
+**NOTE**: It's critical to keep a backup of your `wallet.dat` file. This file contains your private keys and without them you will lose acess to any PLSR stored in your wallet. See the [Windows Backup Guide](WindowsGUI-Troubleshooting#back-up-your-wallet) for instructions.
 
 ## 2. Buy or Mine Your First PLSR
 
 The fastest way to acquire your first PLSR is to buy it. [Exbitron](https://www.exbitron.com) offers BTC, LTC, and BUSD trading pairs.
 
-If you have a computer you can also mine PLSR. See the [Pulsar Mining Guide](MiningGuide.md) for details.
+If you have a computer you can also mine PLSR. See the [Pulsar Mining Guide](MiningGuide) for details.
 
 ## 3. Stake Your PLSR to Earn More
 

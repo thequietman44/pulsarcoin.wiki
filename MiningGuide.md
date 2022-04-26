@@ -4,7 +4,7 @@
 To get started mining PulsarCoin you will need:
  - a PC with a 64-bit x86 CPU
  - the latest [SRBMiner](https://github.com/doktor83/SRBMiner-Multi/releases) for Windows or Linux
- - A [Pulsar wallet](GettingStartedGuide.md#1-get-the-pulsar-wallet) address to receive mining rewards
+ - A [Pulsar wallet](GettingStartedGuide#1-get-the-pulsar-wallet) address to receive mining rewards
 
 ## Profitability
 
@@ -12,7 +12,7 @@ You can see a list of hashrates reported for different CPUs here: https://github
 
 As difficulty changes rewards may go down, but at the moment 100KH/s will earn about 25 PLSR/day.
 
-Whether it is profitable for you to mine PLSR depends on your hardware and electricity cost. If the cost of electricity is higher than the cost to buy the same amount of PLSR/day, then you may want to [buy PLSR](GettingStartedGuide.md#2-buy-or-mine-your-first-plsr) and [stake it](GettingStartedGuide.md#3-stake-your-plsr-to-earn-more).
+Whether it is profitable for you to mine PLSR depends on your hardware and electricity cost. If the cost of electricity is higher than the cost to buy the same amount of PLSR/day, then you may want to [buy PLSR](GettingStartedGuide#2-buy-or-mine-your-first-plsr) and [stake it](GettingStartedGuide#3-stake-your-plsr-to-earn-more).
 
 ## Start Mining
 
