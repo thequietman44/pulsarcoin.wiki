@@ -30,7 +30,7 @@
 
  7. After the Pulsar splash screen you should see the main Pulsar wallet window indicating that the wallet is currently syncing the blockchain.
  
-    **NOTE**: This process normally takes less than an hour but may take longer depending on your network speed and other factors. If syncing appears to be stuck or does not start, see the [Troubleshooting Guide](WindowsGUI-Troubleshooting).
+    **NOTE**: This process normally takes less than an hour but may take longer depending on your network speed and other factors. If syncing appears to be stuck or does not start, see the [Troubleshooting Guide](Windows-GUI---Troubleshooting).
 
     <img src="images/win-gui-walletsyncing.png" width="600">
 
@@ -90,4 +90,4 @@
 
  20. You now have a working and secured Pulsar wallet!
 
- **NOTE**: It's **critical** to keep a backup of your `wallet.dat` file! This file contains your private keys and without them you will lose acess to any PLSR stored in your wallet. See the [Backup Guide](WindowsGUI-Troubleshooting#back-up-your-wallet) for instructions.
+ **NOTE**: It's **critical** to keep a backup of your `wallet.dat` file! This file contains your private keys and without them you will lose acess to any PLSR stored in your wallet. See the [Backup Guide](Windows-GUI---Troubleshooting#back-up-your-wallet) for instructions.
