@@ -1,8 +1,10 @@
-### Requirements
+# Linux CLI Wallet - Push Notifications for Staking
+
+## Requirements
 You will need a free Pushover account (https://pushover.net/) for the push notifications. Any other push service API could also work, but for the purposes of this guide we'll use Pushover.
 You will need your "User Key" and an "API Token/Key" from your Pushover account. You will also need at least 1 device registered with Pushover to receive push notifications, details can be found in Pushover's documentation.
 
-### Pushover Script Setup 
+## Pushover Script Setup 
  
 1. Install `wget` if it's not already installed:
 ```
@@ -45,10 +47,8 @@ pushover "This is a test message"
 7. You should receive a push notification within a few seconds. If not, make sure you pasted the correct User and API key. 
 **Note:** You can now use the `pushover` command to send push notifications from any script or terminal on this PC.
 
-&nbsp;  
-&nbsp;  
 
-### Staking Reward Script Setup
+## Staking Reward Script Setup
 
 1. Install one dependency `jq`:
 ```
@@ -74,22 +74,6 @@ SCRIPTDIR=~/pulsar-scripts
 BLOCKHASHFILE="$SCRIPTDIR/blockhashes.txt"
 
 touch $BLOCKHASHFILE
-
-# Make sure pulsard is running
-if ( ! pgrep pulsard > /dev/null ); then
-    echo "pulsard is not running!"
-    pushover "pulsard is not running!"
-
-    # Start pulsard
-    $PULSARDIR/pulsard --server --daemon --banscore=10000
-
-    # Uncomment the following 2 lines and insert your wallet password if you want your wallet to unlock automatically
-    #sleep 30
-    #$PULSARDIR/pulsar-cli walletpassphrase "YOUR PASSPHRASE HERE" 31536000 true
-
-    # Clean exit instead of running the rest of the script
-    exit 0
-fi
 
 # Variables
 CURRENTTIME=$(date +%s)
@@ -136,7 +120,7 @@ chmod +x pulsar_wallet_push.sh
 ```
 8. If you already had staking rewards you should see push notifications for each of them now. Otherwise you should only see the message with the wallet unlock timeout info.
 
-### Cron Job Setup
+## Cron Job Setup
 
 1. Edit your crontab file:
 ```

@@ -1,12 +1,14 @@
-1. Download the latest Pulsar Linux release and extract:
-```
-wget https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases/download/v1.1.1/pulsar-1.1.1-linux_gnu64.tar.gz
+# Linux CLI Wallet and Staking
+
+ 1. Download the latest Pulsar Linux release and extract:
+ ```
+ wget https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases/download/v1.1.1/pulsar-1.1.1-linux_gnu64.tar.gz
 tar xvf pulsar-1.1.1-linux_gnu64.tar.gz
 ```
-2. Run `pulsard` in the background as a server to start syncing the blockchain:
-```
-./pulsard --server --daemon --banscore=10000
-```
+ 2. Run `pulsard` in the background as a server to start syncing the blockchain:
+ ```
+ ./pulsard --server --daemon --banscore=10000
+ ```
 3. View your default wallet address, or generate a new receiving address:
 ```
 ./pulsar-cli getaccountaddress ""
@@ -45,7 +47,7 @@ or
   "keypoolsize_hd_internal": 1000,
   "unlocked_until": 1647889297,
   "unlocked_staking_only": true,
-  "hdmasterkeyid": "60f00bca22c54fb1b43x4adfg8b38d62e552948a"
+  "hdmasterkeyid": "60f90fca29c58fb1b43d4adfb8b68d62e552948a"
 }
 ```
 8. There are many other commands available, to see them all run this:
