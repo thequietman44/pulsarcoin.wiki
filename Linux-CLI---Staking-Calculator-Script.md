@@ -1,5 +1,3 @@
-# Linux CLI - Staking Calculator Script
-
 1. Install two dependencies `jq` and `bc`:
 ```
 sudo apt install jq bc -y

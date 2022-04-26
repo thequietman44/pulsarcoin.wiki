@@ -1,5 +1,3 @@
-# Linux CLI Wallet and Staking
-
  1. Download the latest Pulsar Linux release and extract:
  ```
  wget https://github.com/PulsarCoin/Pulsar-Coin-Cryptocurrency/releases/download/v1.1.1/pulsar-1.1.1-linux_gnu64.tar.gz

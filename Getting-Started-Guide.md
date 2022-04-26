@@ -1,10 +1,8 @@
-# Getting Started with PulsarCoin
-
 If you have any questions about PulsarCoin (PLSR) that are not answered on the website, the [PulsarCoin Discord](https://discord.gg/7feEVsvDj9) has many active members who can answer your questions or direct you to someone who can.
 
 ## 1. Get the Pulsar Wallet
 
-Before you can acquire PLSR you need a place to store it. See the [Windows wallet setup guide](Windows-GUI---Wallet-Setup) or the [Linux CLI wallet setup guide](Linux-CLI---Wallet-Staking-Setup) for step-by-step instructions to install the Pulsar wallet and get an address to deposit your PLSR.
+Before you can acquire PLSR you need a place to store it. See the [Windows wallet setup guide](Windows-GUI---Wallet-Setup) or the [Linux CLI wallet setup guide](Linux-CLI---Wallet-and-Staking-Setup) for step-by-step instructions to install the Pulsar wallet and get an address to deposit your PLSR.
 
 Another option is to sign up for an online [Beehive Wallet](https://beehivewallet.link/index) to store and stake your PLSR. While the official Pulsar wallet is recommended, Beehive Wallet is a convenient option for those who plan to stake and hold PLSR.
 

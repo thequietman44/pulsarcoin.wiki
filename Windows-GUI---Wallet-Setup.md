@@ -1,5 +1,3 @@
-# Windows GUI Wallet Setup
-
  1. Download the latest Pulsar Windows release (1.1.1 in this example) and extract.
 
  2. Double-click `pulsar-1.1.1-win64-setup.exe` to begin setup.
