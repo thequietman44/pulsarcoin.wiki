@@ -8,11 +8,9 @@ To get started mining PulsarCoin you will need:
 
 ## Profitability
 
-You can see a list of hashrates reported for different CPUs here: https://github.com/pctrading/cryptodocs/wiki/PLSR#hashrates
+Whether it is profitable for you to mine PLSR depends on your hardware and electricity cost. If the cost of electricity is higher than the cost to buy the same amount of PLSR/day, then you may want to [buy PLSR](Getting-Started-Guide#2-buy-or-mine-your-first-plsr) and [stake it](Getting-Started-Guide#3-stake-your-plsr-to-earn-more).
 
 As difficulty changes rewards may go down, but at the moment 100KH/s will earn about 25 PLSR/day.
-
-Whether it is profitable for you to mine PLSR depends on your hardware and electricity cost. If the cost of electricity is higher than the cost to buy the same amount of PLSR/day, then you may want to [buy PLSR](Getting-Started-Guide#2-buy-or-mine-your-first-plsr) and [stake it](Getting-Started-Guide#3-stake-your-plsr-to-earn-more).
 
 ## Start Mining
 
@@ -28,7 +26,7 @@ Check the list of pools on [MiningPoolStats.stream](https://miningpoolstats.stre
 
 ### Configure Your Miner
 
-Many pools have a configuration generator that produces a string of text you can copy/paste into different miners. Below are two examples using Rplant and Zergpool. Replace `<PLSR_wallet>` with your Pulsar wallet receiving address, and `<Worker_Name>` with a name you would like to use to identify your miner on the pool.
+Many pools have a configuration generator that produces a string of text you can copy/paste into different miners. Below are two examples for Windows using Rplant and Zergpool. Replace `<PLSR_wallet>` with your Pulsar wallet receiving address, and `<Worker_Name>` with a name you would like to use to identify your miner on the pool. 
 ```
 :: Rplant
 SRBMiner-MULTI.exe --algorithm curvehash --pool stratum+ssl://stratum-na.rplant.xyz:17030 --wallet <PLSR_wallet>.<Worker_Name> --disable-gpu
